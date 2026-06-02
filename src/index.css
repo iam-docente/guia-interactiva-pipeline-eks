@@ -1,0 +1,45 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:ital,wght@0,300..900;1,300..900&family=JetBrains+Mono:ital,wght@0,100..800;1,100..800&family=Space+Grotesk:wght@300..700&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+  --font-display: "Space Grotesk", "Inter", sans-serif;
+  
+  /* Technical Dashboard Theme Color Variables */
+  --color-github-dark: #0d1117;
+  --color-github-card: #161b22;
+  --color-github-hover: #1f2937;
+  --color-github-border: #30363d;
+  --color-github-text: #c9d1d9;
+  --color-github-bright: #f0f6fc;
+  
+  --color-vscode-blue: #007acc;
+  --color-duoc-yellow: #FFD400;
+  --color-duoc-navy: #002D54;
+}
+
+@layer base {
+  body {
+    background-color: #0d1117; /* GitHub Dark Mode main background */
+    color: #c9d1d9;
+    font-family: var(--font-sans);
+  }
+}
+
+/* Custom scrollbars for code/terminal blocks */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+::-webkit-scrollbar-track {
+  background: #1E293B;
+  border-radius: 4px;
+}
+::-webkit-scrollbar-thumb {
+  background: #475569;
+  border-radius: 4px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #64748B;
+}

@@ -1,0 +1,6 @@
+{
+  "name": "Guia Interactiva Pipeline EKS DUOC-UC",
+  "description": "Una plataforma edtech altamente interactiva para guiar y validar a estudiantes de Ingenieria Informatica DUOC-UC en la Actividad 3.4 de DevOps: Pipeline con GitHub Actions y Amazon EKS.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
